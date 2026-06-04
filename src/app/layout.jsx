@@ -50,14 +50,23 @@ const hankenGrotesk = Hanken_Grotesk({
     variable: '--font-hanken',
 });
 
+export const metadata = {
+    metadataBase: new URL('https://www.allanfernandes.dev'),
+    openGraph: {
+        siteName: 'Allan Fernandes',
+        locale: 'en_GB',
+        type: 'website',
+    },
+    twitter: {
+        card: 'summary_large_image',
+    },
+};
+
 export default function RootLayout({ children }) {
     return (
         <html lang="en">
             <head>
-                <link
-                    rel="icon"
-                    href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%2210 0 100 100%22><text y=%22.90em%22 font-size=%2290%22>🦡</text></svg>"
-                ></link>
+                <link rel="icon" type="image/png" href="/favicon.png" />
                 <meta charSet="UTF-8" />
                 <meta name="theme-color" content="#F5C800" />
             </head>

@@ -1543,6 +1543,14 @@ main {
   color: var(--gold);
 }
 
+/* stack CTAs full-width and equal on phones */
+@media (max-width:600px) {
+  .afmin .cta {
+    flex-direction: column;
+    align-items: stretch;
+  }
+}
+
 /* ---------- vitruvian frame ---------- */
 .afmin .figframe {
   position: relative;
@@ -1709,6 +1717,16 @@ main {
 
 /* stack the stats vertically on phones so labels aren't squeezed */
 @media (max-width:600px) {
+  .afmin .eyebrow {
+    font-size: 10px;
+    letter-spacing: .16em;
+    gap: 10px;
+  }
+
+  .afmin .eyebrow::before {
+    width: 24px;
+  }
+
   .afmin .stats {
     flex-direction: column;
   }
@@ -1856,6 +1874,13 @@ main {
   font-size: 13px;
   color: var(--m-muted);
   margin-top: 4px;
+}
+
+.afmin .work .work-badge {
+  display: block;
+  width: 180px;
+  height: auto;
+  margin-top: 12px;
 }
 
 .afmin .work .tags {

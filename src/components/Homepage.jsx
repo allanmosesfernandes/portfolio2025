@@ -6,21 +6,25 @@ import { workJSON, formatDate } from '@/app/utils';
 const selectedWork = [
     {
         title: 'Royal London — Broker Portal',
-        meta: 'Case management for equity-release advisors, end to end.',
+        meta: 'Core React components serving 23,000+ daily users; drove a 47.3% lift in adviser processing efficiency.',
         tags: 'React · TS · Playwright',
         href: 'https://www.youtube.com/watch?v=YpkjyMbBHTg',
     },
     {
-        title: 'Royal London — Equity Release',
-        meta: 'Rebuilt to the Royal London brand for advisers and users.',
-        tags: 'Twig · PHP · SCSS',
-        href: 'https://equityrelease.royallondon.com/',
+        title: 'Was ist los mit Jaron?',
+        meta: "Frontend for Germany's national child-protection training game, by the Federal Commissioner (UBSKM).",
+        tags: 'WordPress · PHP · SCSS',
+        href: 'https://www.was-ist-los-mit-jaron.de/about/',
     },
     {
         title: 'Daily Stoic Reminders',
-        meta: 'A web app that sends a stoic prompt to reflect on, daily.',
+        meta: 'A daily stoic prompt to reflect on. 81 upvotes on its Product Hunt launch.',
         tags: 'React · Firebase',
         href: 'https://dailystoicreminders.uk/',
+        badge: {
+            src: 'https://api.producthunt.com/widgets/embed-image/v1/featured.svg?post_id=397280&theme=light',
+            alt: 'Daily Stoic Reminders — Featured on Product Hunt',
+        },
     },
 ];
 
@@ -82,14 +86,25 @@ const recommendations = [
     },
 ];
 
+/* ── Featured writing (hand-picked, in order) ──────────────── */
+const FEATURED_WRITING = [
+    'aws-summit-2026',
+    'start-your-side-project',
+    'enforcing-code-quality-using-github-actions',
+];
+
 const Homepage = ({ posts = [] }) => {
+    const featuredPosts = FEATURED_WRITING.map((slug) =>
+        posts.find((post) => post.slug === slug)
+    ).filter(Boolean);
+
     return (
         <div className="afmin">
             <div className="wrap">
                 {/* ── HERO ────────────────────────────────────── */}
                 <header className="hero">
                     <div>
-                        <div className="eyebrow rise d2">London, UK · Software Engineer</div>
+                        <div className="eyebrow rise d2">London, UK · Software Engineer · 5+ yrs</div>
                         <h1 className="rise d2">
                             Building cool
                             <br />
@@ -100,8 +115,9 @@ const Homepage = ({ posts = [] }) => {
                         <p className="lede rise d3 max-w-[100%]">
                             Hi, my name is <span className="golden">Allan Fernandes.</span>
                             <br /> I'm a <span className="golden">software engineer</span> who
-                            builds (and occasionally designs) accessible, human-centred things for
-                            the web. <br />
+                            builds across the stack (and occasionally designs) for the web, with a
+                            genuine passion for great <span className="golden">user experience</span>.{' '}
+                            <br />
                             <br />
                             Currently working at{' '}
                             <a
@@ -115,7 +131,11 @@ const Homepage = ({ posts = [] }) => {
                             , where millions of people turn their favourite photos into something
                             they can actually hold. <br />
                             <br />
-                            When I'm not online you'll find me playing football,{' '}
+                            When I'm not online you'll find me{' '}
+                            <Link href="/tekkers" className="golden">
+                                playing football
+                            </Link>
+                            ,{' '}
                             <a
                                 href="https://strava.com/athletes/112155710"
                                 target="_blank"
@@ -123,6 +143,15 @@ const Homepage = ({ posts = [] }) => {
                                 className="golden"
                             >
                                 running
+                            </a>
+                            ,{' '}
+                            <a
+                                href="https://www.goodreads.com/user/show/185760981-allan-fernandes"
+                                target="_blank"
+                                rel="noopener noreferrer"
+                                className="golden"
+                            >
+                                reading
                             </a>
                             , or writing about what I break and fix.
                             {/* Five years writing software that cares about accessibility and the people on
@@ -162,8 +191,8 @@ const Homepage = ({ posts = [] }) => {
                 {/* ── STATS ───────────────────────────────────── */}
                 <div className="stats rise d5">
                     <div className="stat">
-                        <b>50+</b>
-                        <span>Unfinished side projects</span>
+                        <b>23k+</b>
+                        <span>Daily users served</span>
                     </div>
                     <div className="stat">
                         <b>∞</b>
@@ -198,6 +227,17 @@ const Homepage = ({ posts = [] }) => {
                             <span>
                                 <div className="title">{item.title}</div>
                                 <div className="meta">{item.meta}</div>
+                                {item.badge && (
+                                    /* eslint-disable-next-line @next/next/no-img-element */
+                                    <img
+                                        className="work-badge"
+                                        src={item.badge.src}
+                                        alt={item.badge.alt}
+                                        width={180}
+                                        height={49}
+                                        loading="lazy"
+                                    />
+                                )}
                             </span>
                             <span className="tags">
                                 {item.tags} &nbsp;<span className="arr">→</span>
@@ -290,7 +330,7 @@ const Homepage = ({ posts = [] }) => {
                 </section>
 
                 {/* ── WRITING ─────────────────────────────────── */}
-                {posts.length > 0 && (
+                {featuredPosts.length > 0 && (
                     <section id="writing" className="work writing">
                         <div className="shead">
                             <span className="snum">05</span>
@@ -302,7 +342,7 @@ const Homepage = ({ posts = [] }) => {
                             </Link>
                         </div>
 
-                        {posts.slice(0, 4).map((post, i) => (
+                        {featuredPosts.map((post, i) => (
                             <Link key={post.slug} href={`/blog/${post.slug}`}>
                                 <span className="idx">{String(i + 1).padStart(3, '0')}</span>
                                 <span>

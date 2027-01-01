@@ -69,6 +69,7 @@ const MinimalNav = () => {
                     <a className="hidem" href={expHref}>
                         Experience
                     </a>
+                    <Link prefetch={false} className="hidem" href="/reading">Reading</Link>
                     <Link className="hidem" href="/blog">
                         Blog
                     </Link>
@@ -124,6 +125,7 @@ const MinimalNav = () => {
                             <a href={expHref} onClick={closeMenu}>
                                 Experience
                             </a>
+                            <Link prefetch={false} href="/reading" onClick={closeMenu}>Reading</Link>
                             <Link href="/blog" onClick={closeMenu}>
                                 Blog
                             </Link>

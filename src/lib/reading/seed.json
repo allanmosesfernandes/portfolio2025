@@ -1,0 +1,254 @@
+[
+  [
+    "1",
+    "Of Mice and Men",
+    "John Steinbeck",
+    "book",
+    "Fiction"
+  ],
+  [
+    "2",
+    "The Stranger",
+    "Albert Camus",
+    "book",
+    "Fiction"
+  ],
+  [
+    "3",
+    "The Metamorphosis",
+    "Franz Kafka",
+    "book",
+    "Fiction"
+  ],
+  [
+    "4",
+    "The Death of Ivan Ilyich",
+    "Leo Tolstoy",
+    "book",
+    "Fiction"
+  ],
+  [
+    "5",
+    "Crime and Punishment",
+    "Fyodor Dostoevsky",
+    "book",
+    "Fiction"
+  ],
+  [
+    "6",
+    "The Picture of Dorian Gray",
+    "Oscar Wilde",
+    "book",
+    "Fiction"
+  ],
+  [
+    "7",
+    "Antigone",
+    "Sophocles",
+    "play",
+    "Fiction"
+  ],
+  [
+    "8",
+    "Candide",
+    "Voltaire",
+    "book",
+    "Fiction"
+  ],
+  [
+    "9",
+    "The Catcher in the Rye",
+    "J. D. Salinger",
+    "book",
+    "Fiction"
+  ],
+  [
+    "10",
+    "To Kill a Mockingbird",
+    "Harper Lee",
+    "book",
+    "Fiction"
+  ],
+  [
+    "11",
+    "The Tell-Tale Heart",
+    "Edgar Allan Poe",
+    "short_story",
+    "Fiction"
+  ],
+  [
+    "12",
+    "The Lottery",
+    "Shirley Jackson",
+    "short_story",
+    "Fiction"
+  ],
+  [
+    "13",
+    "Chronicle of a Death Foretold",
+    "Gabriel García Márquez",
+    "book",
+    "Fiction"
+  ],
+  [
+    "14",
+    "The Vegetarian",
+    "Han Kang",
+    "book",
+    "Fiction"
+  ],
+  [
+    "15",
+    "Things Fall Apart",
+    "Chinua Achebe",
+    "book",
+    "Fiction"
+  ],
+  [
+    "16",
+    "Strange Case of Dr Jekyll and Mr Hyde",
+    "Robert Louis Stevenson",
+    "book",
+    "Fiction"
+  ],
+  [
+    "17",
+    "A Good Man Is Hard to Find",
+    "Flannery O'Connor",
+    "short_story",
+    "Fiction"
+  ],
+  [
+    "18",
+    "1984",
+    "George Orwell",
+    "book",
+    "Fiction"
+  ],
+  [
+    "19",
+    "London Falling",
+    "Patrick Radden Keefe",
+    "book",
+    "Non-fiction"
+  ],
+  [
+    "20",
+    "Piranesi",
+    "Susanna Clarke",
+    "book",
+    "Fiction"
+  ],
+  [
+    "21",
+    "Frankenstein",
+    "Mary Shelley",
+    "book",
+    "Fiction"
+  ],
+  [
+    "22",
+    "The Kite Runner",
+    "Khaled Hosseini",
+    "book",
+    "Fiction"
+  ],
+  [
+    "23",
+    "The Memory Police",
+    "Yōko Ogawa",
+    "book",
+    "Fiction"
+  ],
+  [
+    null,
+    "Lolita",
+    "Vladimir Nabokov",
+    "book",
+    "Fiction"
+  ],
+  [
+    null,
+    "The Bell Jar",
+    "Sylvia Plath",
+    "book",
+    "Fiction"
+  ],
+  [
+    null,
+    "Madonna in a Fur Coat",
+    "Sabahattin Ali",
+    "book",
+    "Fiction"
+  ],
+  [
+    null,
+    "Pedro Páramo",
+    "Juan Rulfo",
+    "book",
+    "Fiction"
+  ],
+  [
+    null,
+    "The God of Small Things",
+    "Arundhati Roy",
+    "book",
+    "Fiction"
+  ],
+  [
+    null,
+    "East of Eden",
+    "John Steinbeck",
+    "book",
+    "Fiction"
+  ],
+  [
+    null,
+    "The Wager",
+    "David Grann",
+    "book",
+    "Non-fiction"
+  ],
+  [
+    null,
+    "Killers of the Flower Moon",
+    "David Grann",
+    "book",
+    "Non-fiction"
+  ],
+  [
+    null,
+    "The Trial",
+    "Franz Kafka",
+    "book",
+    "Fiction"
+  ],
+  [
+    null,
+    "The Castle",
+    "Franz Kafka",
+    "book",
+    "Fiction"
+  ],
+  [
+    null,
+    "Pachinko",
+    "Min Jin Lee",
+    "book",
+    "Fiction"
+  ],
+  [
+    null,
+    "Slaughterhouse-Five",
+    "Kurt Vonnegut",
+    "book",
+    "Fiction"
+  ],
+  [
+    null,
+    "A Wizard of Earthsea",
+    "Ursula K. Le Guin",
+    "book",
+    "Fiction"
+  ]
+]

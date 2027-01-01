@@ -340,6 +340,7 @@ function AdminPageContent() {
                             <FaArrowLeft />
                         </Link>
                         <h1 className="text-3xl font-bold sm:text-4xl">Admin</h1>
+                        <Link prefetch={false} href="/reading/admin" className="text-sm underline">Reading</Link>
                     </div>
                     <div className="flex items-center gap-3 sm:gap-4">
                         {token ? (

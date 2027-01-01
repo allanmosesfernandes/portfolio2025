@@ -1,0 +1,64 @@
+/* Only the standalone preview and the Basic-auth desk lack the Next layout. */
+@import url('https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,300;0,400;0,500;1,400&family=Hanken+Grotesk:wght@400;500;600&family=Space+Mono&display=swap');
+:root {
+    --font-fraunces: 'Fraunces', Georgia;
+    --font-hanken: 'Hanken Grotesk', system-ui;
+    --font-mono: 'Space Mono', monospace;
+    --m-ink: #ece7dd;
+    --m-line: #26251f;
+    --gold: #f5c800;
+    --gold-dim: #b8a14a;
+    color-scheme: dark;
+    background: #0a0a0b;
+    color: var(--m-ink);
+    font: 16px/1.6 var(--font-hanken);
+}
+* {
+    box-sizing: border-box;
+    margin: 0;
+}
+a {
+    text-decoration: none;
+    color: inherit;
+}
+.afminnav {
+    background: #0d0d0d;
+}
+.afminnav-inner,
+.navlinks {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+.afminnav-inner {
+    max-width: 1180px;
+    margin: auto;
+    padding: 26px 32px;
+    justify-content: space-between;
+    font-size: 14px;
+}
+.logo {
+    font: 500 20px var(--font-fraunces);
+    letter-spacing: 0.02em;
+}
+.logo span,
+.navlinks a:hover {
+    color: var(--gold);
+}
+.navlinks a {
+    color: #a6a195;
+}
+.navlinks .resume {
+    border: 1px solid var(--m-line);
+    padding: 8px 16px;
+    border-radius: 999px;
+    color: var(--m-ink);
+}
+@media (max-width: 720px) {
+    .hidem {
+        display: none;
+    }
+    .afminnav-inner {
+        padding: 18px 20px;
+    }
+}

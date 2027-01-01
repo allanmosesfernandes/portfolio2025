@@ -4,6 +4,9 @@
     "private": true,
     "type": "module",
     "scripts": {
+        "reading:dev": "node --env-file-if-exists=.env --env-file-if-exists=.env.local scripts/reading-local.js",
+        "reading:seed": "node --env-file-if-exists=.env --env-file-if-exists=.env.local scripts/seed-reading.js",
+        "reading:test": "node tests/reading.test.js",
         "dev": "next dev",
         "build": "next build",
         "start": "next start",

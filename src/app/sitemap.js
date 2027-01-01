@@ -10,6 +10,7 @@ export default async function sitemap() {
 
     const staticRoutes = [
         { url: BASE_URL, changeFrequency: 'weekly', priority: 1 },
+        { url: `${BASE_URL}/reading`, changeFrequency: 'daily', priority: 0.7 },
         { url: `${BASE_URL}/blog`, changeFrequency: 'weekly', priority: 0.8 },
         { url: `${BASE_URL}/projects`, changeFrequency: 'monthly', priority: 0.7 },
         { url: `${BASE_URL}/tekkers`, changeFrequency: 'monthly', priority: 0.5 },
